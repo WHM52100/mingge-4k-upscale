@@ -1,0 +1,16 @@
+# -*- conf -*-
+#
+# support for WebP images, both reading and writing.
+# Requirements:
+# 
+# - Python with the following libraries: webp, Pillow
+#   (all available via pip, e.g: python3 -m pip install webp)
+#
+# - exiftool
+#   
+[ART ImageIO]
+Label=WebP
+Extension=webp
+ReadCommand=python3 webp/webp_io.py -m read
+WriteCommand=python3 webp/webp_io.py -m write
+Format=tiff

@@ -1,0 +1,23 @@
+Version: 1.26.10
+Branch: 1.26.10
+Commit: 1e0e12c
+Commit date: 2026-10-15
+Compiler: cc 15.1.0
+Processor: undefined
+System: Windows
+Bit depth: 64
+Gtkmm: 3.24.10
+Lensfun: 0.3.4.0
+Exiv2: 0.27.7
+LCMS2: 2.17-fastfloat
+LibRaw: 0.22.0
+OpenColorIO: 2.4.2
+CTL interpreter: version 1
+Vulkan: headers 1.x.317, shaders via glslc.exe
+Build type: Release
+Build flags:  -std=c++11 -ffp-contract=off  -Werror=unused-label -fno-math-errno -Wl,--stack,4194304 -Wall -Wuninitialized -Wno-deprecated-declarations -Wno-unused-result -fopenmp -Werror=unknown-pragmas -O3 -DNDEBUG -ftree-vectorize
+Link flags:   
+OpenMP support: ON
+Mi-malloc: V2.2
+Build OS: Windows
+Build date: 2026-10-15T20:54:04Z

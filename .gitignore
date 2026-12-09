@@ -1,0 +1,12 @@
+# 忽略运行产物与临时文件
+__pycache__/
+*.pyc
+*.pyo
+.preview/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# 不上传本地打包产物（Release 走附件）
+明哥4K高清放大.zip

@@ -1,0 +1,21 @@
+# 依赖运行时与大文件（Git LFS）
+*.dll filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.pyd filter=lfs diff=lfs merge=lfs -text
+*.so
+*.dylib
+*.xz filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.tar
+*.gz
+*.dcp filter=lfs diff=lfs merge=lfs -text
+*.json.gz
+# 引擎与运行时目录整体走 LFS
+assets/legacy-doubao/assets/art-fixed-enhance-win64/engine/**
+assets/legacy-doubao/assets/art-fixed-enhance-win64/runtime/**
+assets/legacy-doubao/assets/art-fixed-enhance-win64/sources/**
+# 发布产物
+*.genie
+.wbapp_*
+_download/
+_ghrepo/

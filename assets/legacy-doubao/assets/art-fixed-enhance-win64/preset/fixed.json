@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "engine": "ART",
+  "engine_version": "1.26.10",
+  "pipeline": "srgb8-exif-alpha-v1",
+  "parameters": {
+    "texture": 1,
+    "clarity": 15,
+    "dehaze": 10,
+    "sharpen": 100,
+    "contrast": 0,
+    "radius": 0.6,
+    "threshold": 20,
+    "detail": 0.2,
+    "iterations": 1
+  },
+  "note": "ART 本地清晰增强预设，数值不等同于 Adobe Camera Raw。"
+}

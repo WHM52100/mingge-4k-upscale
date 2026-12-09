@@ -1,0 +1,6 @@
+interface:
+  display_name: "明哥4K高清放大"
+  short_description: "说“用慧明的4K高清放大”即可调用，自动适配图片高清重绘与增强流程"
+  default_prompt: "用慧明的4K高清放大（$mingge-4k-upscale）处理这张图片。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,18 @@
+# -*- conf -*-
+#
+# support for writing HEIC images that can be displayed on a PQ HDR-TV
+#
+# Requirements:
+# 
+# - Python with the following libraries: tifffile pillow_heif numpy
+#   (available via pip, e.g: python3 -m pip install tifffile)
+#
+# - exiftool
+#   
+[ART ImageIO]
+Label=HEIC (PQ HDR-TV 1000 nits)
+Extension=heic
+SaveFormat=heifhdr
+WriteCommand=python3 hif/heif_io.py -m write
+Format=float
+SaveProfile=heifhdr/rec2020-lin.arp
